@@ -24,6 +24,7 @@ HTML documents follow a specific structure:
 
 
 HTML Elements
+
 HTML documents consist of elements, which are enclosed in opening and closing tags. Tags are enclosed in angle brackets. Here are some common HTML elements:
 
 * h1, h2, h3, h4, h5, h6: Headings for different levels of importance, with h1 being the highest
