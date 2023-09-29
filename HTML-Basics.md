@@ -21,3 +21,26 @@ HTML documents follow a specific structure:
 * head': Contains metadata about the document, such as the title (displayed in the browser tab).
 * 'title': Sets the title of the web page.
 * 'body': Contains the main content of the web page that users see.
+
+
+HTML Elements
+HTML documents consist of elements, which are enclosed in opening and closing tags. Tags are enclosed in angle brackets. Here are some common HTML elements:
+
+<h1>, <h2>, <h3>, <h4>, <h5>, <h6>: Headings for different levels of importance, with <h1> being the highest.
+<p>: Paragraphs of text.
+<a href="https://example.com">: Links to other web pages or resources.
+<ul>: Unordered lists (bulleted lists).
+<ol>: Ordered lists (numbered lists).
+<li>: List items within <ul> or <ol>.
+<img src="image.jpg" alt="Description">: Embeds images with optional alt text.
+<strong>: Indicates strong importance.
+<em>: Emphasizes text.
+<u>: Underlines text (not recommended for underlining non-link text).
+
+
+
+
+
+
+
+
