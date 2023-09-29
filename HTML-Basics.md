@@ -16,8 +16,8 @@ HTML documents follow a specific structure:
 </body>
 </html>
 ```
-* '<!DOCTYPE html>': This declaration tells the browser that the document is written in HTML5.
-* '<html>': The root element of an HTML page.
-* <head>': Contains metadata about the document, such as the title (displayed in the browser tab).
-* '<title>': Sets the title of the web page.
-* '<body>': Contains the main content of the web page that users see.
+* '!DOCTYPE html': This declaration tells the browser that the document is written in HTML5.
+* 'html': The root element of an HTML page.
+* head': Contains metadata about the document, such as the title (displayed in the browser tab).
+* 'title': Sets the title of the web page.
+* 'body': Contains the main content of the web page that users see.
