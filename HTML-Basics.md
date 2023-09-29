@@ -15,4 +15,4 @@ HTML documents follow a specific structure:
     <!-- Content goes here -->
 </body>
 </html>
-```html
+```
