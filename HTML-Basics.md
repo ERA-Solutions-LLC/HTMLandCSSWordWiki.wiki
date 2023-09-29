@@ -5,7 +5,7 @@ HTML (Hypertext Markup Language) is the fundamental language of the web. It's us
 HTML Structure
 HTML documents follow a specific structure:
 
---html
+```html
 <!DOCTYPE html>
 <html>
 <head>
@@ -15,4 +15,4 @@ HTML documents follow a specific structure:
     <!-- Content goes here -->
 </body>
 </html>
---html
+```html
