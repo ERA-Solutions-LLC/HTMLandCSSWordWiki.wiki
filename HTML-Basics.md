@@ -36,6 +36,9 @@ HTML documents consist of elements, which are enclosed in opening and closing ta
 * img src="image.jpg" alt="Description": Embeds images with optional alt text
 * u: Underlines text (not recommended for underlining non-link text)
 
+HTML is the foundation of web development. By mastering the basics, you'll be able to create well-structured web pages. Continue exploring more HTML elements and attributes to build interactive and dynamic websites.
+
+
 
 
 
