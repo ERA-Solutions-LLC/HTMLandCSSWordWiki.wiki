@@ -41,16 +41,3 @@ Explore responsive web design principles and best practices for creating website
 
 Dive into advanced HTML and CSS topics, including forms, multimedia, animations, and more.
 
-## Additional Resources
-
-Find external resources, tutorials, and documentation to expand your knowledge of HTML and CSS.
-
-### Contributors
-
-Acknowledgment of contributors who have contributed to this documentation.
-
-### Revision History
-
-Track changes and revisions made to this Wiki.
-
-Thank you for using this documentation to enhance your HTML and CSS skills. Happy coding!
