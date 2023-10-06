@@ -24,19 +24,19 @@ HTML document structure forms the foundation of web pages. Understanding its com
 ### The `<!DOCTYPE>` Declaration
 The `<!DOCTYPE>` declaration specifies the document type and version of HTML being used in your web page:
 ```html
-<!DOCTYPE html> <!-- declaring the document type -->
+<!DOCTYPE html> <!--declaring the document type-->
 ```
 
 ## The `<html>` Element
 The `<html>` element is the root element of an HTML document, enclosing all other elements. Meaning a html will be declared to start a html page and then closed at the very end:
 ```html
 <!DOCTYPE html>
-<html> //housing all the elements of a HTML
+<html> <!--housing all the elements of a HTML-->
    <head>
       <body>
       </body>
    </head>
-</html> //ending the whole document
+</html> <!--ending the whole document-->
 ```
 
 ## The `<head>` Element
@@ -44,11 +44,11 @@ The `<head>` element contains metadata about the document, such as character enc
 ```html
 <!DOCTYPE html>
 <html>
-  <head> // housing all of the metadata about the document 
+  <head> <!--housing all of the metadata about the document-->
      <meta charset="UTF-8">
      <title>My Web Page</title>
      <link rel="stylesheet" href="styles.css">
-  </head> // ending the metadata housing 
+  </head> <!--ending the metadata housing-->
 </html>
 ```
 
@@ -58,7 +58,7 @@ The `<meta>` element provides metadata about the document, including character e
 <!DOCTYPE html>
 <html>
   <head> 
-     <meta charset="UTF-8"> //providing metadata about the document 
+     <meta charset="UTF-8"> <!--providing metadata about the document-->
   </head>
 </html>
 ```
@@ -69,7 +69,7 @@ The `<title>` element sets the title of the web page, displayed in the browser's
 <!DOCTYPE html>
 <html>
   <head> 
-     <title>My Web Page</title> //making the browsers title
+     <title>My Web Page</title> <!--making the browsers title-->
   </head>
 </html>
 ```
@@ -80,7 +80,7 @@ The `<link>` element links external resources like stylesheets or icon files to 
 <!DOCTYPE html>
 <html>
   <head> 
-     <link rel="stylesheet" href="styles.css"> //linking resources
+     <link rel="stylesheet" href="styles.css"> <!--linking resources-->
   </head>
 </html>
 ```
@@ -96,7 +96,7 @@ The first example is placed in the `<head>` section. Placing JavaScript in the `
    <title>My Web Page</title>
    
    <script>
-      // JavaScript code placed in the head section
+      <!--JavaScript code placed in the head section-->
    </script>
 
 </head>
@@ -111,10 +111,10 @@ The second example show script being called at the end of the `<body>` element. 
    <meta charset="UTF-8">
 </head>
   <body>
-      //content
+      <!--content-->
 
    <script>
-      // JavaScript code placed at the end of the body section
+      <!--JavaScript code placed at the end of the body section-->
    </script>
   </body>
 </html>
@@ -128,9 +128,9 @@ The `<body>` element contains the visible content of the web page. It defines th
 <head>
    <meta charset="UTF-8">
 </head>
-  <body> //start of the content 
-      //content
-  </body> // end of the content
+  <body> <!--start of the content--> 
+      <!--content-->
+  </body> <!--end of the content-->
 </html>
 ```
 
