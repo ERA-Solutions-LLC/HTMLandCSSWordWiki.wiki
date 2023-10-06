@@ -1,6 +1,6 @@
 # Table of Contents
-
-1. [Document Content](#document-content)
+1. [Introduction](#introduction)
+2. [Document Content](#document-content)
    - [`<body>`](#body)
    - [Headings](#headings)
    - [`<p>`](#p)
