@@ -2,7 +2,7 @@
 
 HTML (Hypertext Markup Language) is the fundamental language of the web. It's used to structure the content of web pages and tell web browsers how to display that content. This guide will cover the basics of HTML to help you get started with web development.
 
-## HTML Structure
+## [HTML Structure](https://github.com/ERA-Solutions-LLC/HTMLandCSSWordWiki/wiki/HTML-~-1.-Document-Structure-List)
 HTML documents follow a specific structure:
 
 ```html
