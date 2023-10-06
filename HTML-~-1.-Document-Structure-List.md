@@ -29,13 +29,33 @@ For Example:
 <!DOCTYPE html>
 ```
 ## The `<html>` Element
-The `<html>` element is the root element of an HTML document, enclosing all other elements.
+The `<html>` element is the root element of an HTML document, enclosing all other elements. Meaning a html will be declared to start a html page and then closed at the very end. 
 For Example:
 ```html
-<html lang="en">
-   <!-- Document content goes here -->
+<!DOCTYPE html>
+<html>
+   <head>
+      <body>
+      </body>
+   </head>
 </html>
 ```
+
+## The `<head>` Element
+The `<head>` element contains metadata about the document, such as character encoding, title, and linked resources. For Example:
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+     <meta charset="UTF-8">
+     <title>My Web Page</title>
+     <link rel="stylesheet" href="styles.css">
+  </head>
+</html>
+```
+
+
+
 
 
 
