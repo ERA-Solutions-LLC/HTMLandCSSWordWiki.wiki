@@ -4,14 +4,14 @@ Welcome to the HTML and CSS documentation Wiki. This Wiki is a valuable resource
 
 ## Table of Contents
 
-- [Introduction to HTML and CSS]
-- [HTML Basics](#html-basics)
-- [CSS Basics](#css-basics)
-- [HTML Semantic Elements](#html-semantic-elements)
-- [CSS Layout](#css-layout)
-- [Responsive Web Design](#responsive-web-design)
-- [Advanced Topics](#advanced-topics)
-- [Additional Resources](#additional-resources)
+- Introduction to HTML and CSS
+- HTML Basics
+- CSS Basics
+- HTML Semantic Elements
+- CSS Layout
+- Responsive Web Design
+- Advanced Topics
+- Additional Resources
 
 ## Introduction to HTML and CSS
 
