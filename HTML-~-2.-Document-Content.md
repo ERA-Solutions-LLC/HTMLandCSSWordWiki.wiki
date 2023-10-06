@@ -36,8 +36,8 @@ The `<body>` element contains the visible content of the web page, including tex
    <head>
       <title>My Web Page</title>
    </head>
-   <body> /*Starting a body of content for the web page*/
-      <p>This is the main content of my page.</p> /* Content of the body */
+   <body> <!--Starting a body of content for the web page-->
+      <p>This is the main content of my page.</p> <!--Content of the body-->
    </body> /* End of the body */
 </html>
 ```
