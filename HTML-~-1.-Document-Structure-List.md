@@ -94,7 +94,7 @@ The first example is placed in the `<head>` section. Placing JavaScript in the `
    <title>My Web Page</title>
    
    <script>
-      <!--JavaScript code placed in the head section-->
+      /* JavaScript code placed in the head section */
    </script>
 
 </head>
@@ -112,7 +112,7 @@ The second example show script being called at the end of the `<body>` element. 
       <!--content-->
 
    <script>
-      <!--JavaScript code placed at the end of the body section-->
+      /* JavaScript code placed at the end of the body section */
    </script>
   </body>
 </html>
