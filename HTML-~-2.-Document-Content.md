@@ -38,7 +38,7 @@ The `<body>` element contains the visible content of the web page, including tex
    </head>
    <body> <!--Starting a body of content for the web page-->
       <p>This is the main content of my page.</p> <!--Content of the body-->
-   </body> /* End of the body */
+   </body> <!--End of the body-->
 </html>
 ```
 ## Headings
@@ -50,7 +50,7 @@ Headings define the structure and hierarchy of content, with `<h1>` being the hi
       <title>My Web Page</title>
    </head>
    <body>
-      <h1> Welcome to My Web Page </h1> /* The headings will grow smaller in size when h1 increases */
+      <h1> Welcome to My Web Page </h1> <!--The headings will grow smaller in size when h1 increases-->
       <h2> This is my web page </h2>
       <h3> Introduction </h3>
       <h4> What is this web page </h4>
@@ -69,7 +69,7 @@ The `<p>` element represents a paragraph of text, allowing you to organize and f
       <title>My Web Page</title>
    </head>
    <body>
-      <p>This is a paragraph.</p> /* Will create a paragraph of text in the body */
+      <p>This is a paragraph.</p> <!--Will create a paragraph of text in the body-->
    </body>
 </html>
 ```
@@ -83,7 +83,7 @@ The `<br>` element inserts a line break within text, forcing content after it to
       <title>My Web Page</title>
    </head>
    <body>
-      <p>This is a line<br>break.</p> /* There will be a line break between 'line' % 'break' creating a new line of text */
+      <p>This is a line<br>break.</p> <!--There will be a line break between 'line' % 'break' creating a new line of text-->
    </body>
 </html>
 ```
@@ -97,7 +97,7 @@ The `<hr>` element inserts a thematic break or horizontal line, typically used t
       <title>My Web Page</title>
    </head>
    <body>
-      <p>Text above<hr>Text below</p> /* This will separate into two, the top and bottom */
+      <p>Text above<hr>Text below</p> <!--This will separate into two, the top and bottom-->
    </body>
 </html>
 ```
@@ -111,7 +111,7 @@ The `<pre>` element displays preformatted text, preserving whitespace and line b
    <title>My Web Page</title>
  </head>
    <body>
-      <pre> /* This will show just like this in the web page */
+      <pre> <!--This will show just like this in the web page-->
         This is
         preformatted
         text.
@@ -129,7 +129,7 @@ The `<blockquote>` element defines a block-level quotation, often used to highli
       <title>My Web Page</title>
    </head>
    <body>
-      <blockquote> /* Will make a box like container to contain text, useful for quotes*/
+      <blockquote> <!--Will make a box like container to contain text, useful for quotes-->
          This is a blockquote.
          It can span multiple lines.
       </blockquote>
@@ -146,7 +146,7 @@ The `<q>` element defines an inline quotation, typically used for short, inline 
       <title>My Web Page</title>
    </head>
    <body>
-      <p>He said <q>Hello</q>.</p> /* Will create a more subtle quote next to the normal paragraph text */
+      <p>He said <q>Hello</q>.</p> <!--Will create a more subtle quote next to the normal paragraph text-->
    </body>
 </html>
 ```
@@ -160,7 +160,7 @@ The `<cite>` element marks the title of a work or the name of an author, providi
       <title>My Web Page</title>
    </head>
    <body>
-      <p>The book <cite>War and Peace</cite> is a classic.</p> /* Will mark the title between the cite */
+      <p>The book <cite>War and Peace</cite> is a classic.</p> <!--Will mark the title between the cite-->
    </body>
 </html>
 ```
@@ -175,7 +175,7 @@ The `<abbr>` element represents an abbreviation or acronym, and the `title` attr
    </head>
    <body>
       <p><abbr title="World Health Organization">WHO</abbr> is an international organization.</p>
-      /* This will abbreviate to 'WHO', however when hovering over 'WHO' it will show the full name */
+      <!--This will abbreviate to 'WHO', however when hovering over 'WHO' it will show the full name-->
    </body>
 </html>
 ```
@@ -191,7 +191,7 @@ The `<address>` element indicates contact information or authorship details, oft
    <body>
       <address>
         Contact us at <a href="mailto:contact@example.com">contact@example.com</a>.
-        /* This will create special text with the info */
+        <!--This will create special text with the info-->
       </address>
    </body>
 </html>
@@ -207,7 +207,7 @@ The `<time>` element represents date and time information, useful for machine-re
    </head>
    <body>
       <p>The event starts at <time datetime="2023-10-15T18:30:00">6:30 PM</time>.</p>
-      /* This will just showcase the time specified */
+      <!--This will just showcase the time specified-->
    </body>
 </html>
 ```
@@ -221,7 +221,7 @@ The `<mark>` element highlights text for reference or emphasis, typically displa
       <title>My Web Page</title>
    </head>
    <body>
-      <p>This is <mark>highlighted</mark> text.</p> /* Will highlight the text between */
+      <p>This is <mark>highlighted</mark> text.</p> <!--Will highlight the text between-->
    </body>
 </html>
 ```
@@ -235,7 +235,7 @@ The `<em>` element emphasizes text, often displayed as italic to indicate emphas
       <title>My Web Page</title>
    </head>
    <body>
-      <p><em>This is emphasized text.</em></p> /* Will change the text into italic */
+      <p><em>This is emphasized text.</em></p> <!--Will change the text into italic-->
    </body>
 </html>
 ```
@@ -249,7 +249,7 @@ The `<strong>` element indicates strong importance, often displayed as bold to c
       <title>My Web Page</title>
    </head>
    <body>
-      <p><strong>This is important.</strong></p> /* Will bold the text */
+      <p><strong>This is important.</strong></p> <!--Will bold the text-->
    </body>
 </html>
 ```
@@ -263,7 +263,7 @@ The `<small>` element reduces text size for fine print or side comments.
       <title>My Web Page</title>
    </head>
    <body>
-      <p>This is <small>small text</small> for fine print.</p> /* Will create a smaller size of text */
+      <p>This is <small>small text</small> for fine print.</p> <!--Will create a smaller size of text-->
    </body>
 </html>
 ```
@@ -278,7 +278,7 @@ The `<sub>` element renders text as a subscript, e.g., H<sub>2</sub>O for chemic
    </head>
    <body>
       <p>Water is represented as H<sub>2</sub>O.</p>
-      /* This will create a small 2 between 'H' & 'O' to look like a chemical formula */
+      <!--This will create a small 2 between 'H' & 'O' to look like a chemical formula-->
    </body>
 </html>
 ```
@@ -293,7 +293,7 @@ The `<sup>` element renders text as a superscript, e.g., 10<sup>2</sup> for math
    </head>
    <body>
       <p>10<sup>2</sup> equals 100.</p>
-      /* Will show the a smaller 2 but on the top. Creating ten squared */
+      <!--Will show the a smaller 2 but on the top. Creating ten squared-->
    </body>
 </html>
 ```
