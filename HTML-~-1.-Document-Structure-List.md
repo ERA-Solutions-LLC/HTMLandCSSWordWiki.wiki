@@ -9,9 +9,8 @@
    - [The `<title>` Element](#the-title-element)
    - [The `<link>` Element](#the-link-element)
    - [The `<style>` Element](#the-style-element)
-   - [The `<script>` Element](#the-script-element)
    - [The `<body>` Element](#the-body-element)
-   - [Structural Elements (HTML5)](#structural-elements-html5)
+   - [The `<script>` Element](#the-script-element)
 
 ## Introduction
 
@@ -134,6 +133,38 @@ The `<body>` element contains the visible content of the web page. It defines th
 </html>
 ```
 
+## The `<style>` Element
+The `<style>` element contains inline CSS rules for styling the document. CSS (Cascading Style Sheets) is used to define the appearance and layout of HTML elements:
+```html
+<!DOCTYPE html>
+<html>
+<head>
+   <meta charset="UTF-8">
+   <style>
+      <!--Define CSS rules for styling the document-->
+      body {
+         font-family: Arial, sans-serif;
+         background-color: #f0f0f0;
+         margin: 0;
+         padding: 0;
+      }
+      <!--Add more CSS rules as needed-->
+   </style>
+</head>
+</html>
+```
+However `style` can be applied directly to individual HTML elements using inline styling. This method is useful when you want to style specific elements without using an external stylesheet or the `<style>` element, it will look like this:
+```html
+<!DOCTYPE html>
+<html>
+ <head>
+   <meta charset="UTF-8">
+ </head>
+   <body>
+     <h1 style="color: #333; font-size: 24px;">Welcome to My Web Page</h1> <!--Using styling directly to the HTML h1 element-->
+   </body>>
+</html>
+```
 
 
 
