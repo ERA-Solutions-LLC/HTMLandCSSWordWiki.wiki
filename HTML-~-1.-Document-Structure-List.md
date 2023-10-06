@@ -24,13 +24,13 @@ HTML document structure forms the foundation of web pages. Understanding its com
 ### The `<!DOCTYPE>` Declaration
 
 The `<!DOCTYPE>` declaration specifies the document type and version of HTML being used in your web page.
-Example:
+For Example:
 ```html
 <!DOCTYPE html>
 ```
 ## The `<html>` Element
 The `<html>` element is the root element of an HTML document, enclosing all other elements.
-Example:
+For Example:
 ```html
 <html lang="en">
    <!-- Document content goes here -->
