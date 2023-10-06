@@ -30,7 +30,7 @@ Document content elements are used to create and structure the visible content o
 
 The `<body>` element contains the visible content of the web page, including text, images, links, and other elements.
 
-## Headings (`<h1>`, `<h2>`, `<h3>`, `<h4>`, `<h5>`, `<h6>`)
+## Headings
 
 Headings define the structure and hierarchy of content, with `<h1>` being the highest (most important) and `<h6>` the lowest.
 
