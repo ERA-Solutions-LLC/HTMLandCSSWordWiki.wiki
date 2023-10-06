@@ -1,3 +1,4 @@
+#Welcome to the HTML and CSS Word Wiki!
 # Introduction to HTML
 
 Welcome to the HTML documentation in our GitHub Wiki. This section serves as your gateway to understanding the fundamentals of HTML (Hypertext Markup Language), the backbone of web development. Whether you're a beginner looking to grasp the basics or an experienced developer seeking a quick reference, you'll find valuable information here.
