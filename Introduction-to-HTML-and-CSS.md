@@ -37,7 +37,7 @@ Master CSS layout techniques, such as Flexbox and Grid, to create responsive and
 
 Explore responsive web design principles and best practices for creating websites that adapt to various devices.
 
-## Advanced Topics
+ Advanced Topics
 
 Dive into advanced HTML and CSS topics, including forms, multimedia, animations, and more.
 
