@@ -14,13 +14,12 @@
 
 ## Introduction
 
-This section provides an introduction to HTML document structure and its importance in web development.
+This section provides an introduction to HTML document structure and its elements while showcasing examples of them. Each element will be classified and given a explanation of their roles in HTML Document Structure
 
 ## HTML Document Structure
-
 HTML document structure forms the foundation of web pages. Understanding its components is crucial for creating well-organized and accessible content.
 
-### The `<!DOCTYPE>` Declaration
+## The `<!DOCTYPE>` Declaration
 The `<!DOCTYPE>` declaration specifies the document type and version of HTML being used in your web page:
 ```html
 <!DOCTYPE html> <!--declaring the document type-->
