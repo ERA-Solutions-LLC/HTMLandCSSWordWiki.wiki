@@ -1,8 +1,8 @@
-HTML Basics
+## HTML Basics
 
 HTML (Hypertext Markup Language) is the fundamental language of the web. It's used to structure the content of web pages and tell web browsers how to display that content. This guide will cover the basics of HTML to help you get started with web development.
 
-HTML Structure
+## HTML Structure
 HTML documents follow a specific structure:
 
 ```html
@@ -23,7 +23,7 @@ HTML documents follow a specific structure:
 * **'body'**: Contains the main content of the web page that users see.
 
 
-HTML Elements
+## HTML Elements
 
 HTML documents consist of elements, which are enclosed in opening and closing tags. Tags are enclosed in angle brackets. Here are some common HTML elements:
 
