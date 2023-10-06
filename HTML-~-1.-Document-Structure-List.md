@@ -22,15 +22,13 @@ This section provides an introduction to HTML document structure and its importa
 HTML document structure forms the foundation of web pages. Understanding its components is crucial for creating well-organized and accessible content.
 
 ### The `<!DOCTYPE>` Declaration
-
-The `<!DOCTYPE>` declaration specifies the document type and version of HTML being used in your web page.
-For Example:
+The `<!DOCTYPE>` declaration specifies the document type and version of HTML being used in your web page:
 ```html
 <!DOCTYPE html>
 ```
+
 ## The `<html>` Element
-The `<html>` element is the root element of an HTML document, enclosing all other elements. Meaning a html will be declared to start a html page and then closed at the very end. 
-For Example:
+The `<html>` element is the root element of an HTML document, enclosing all other elements. Meaning a html will be declared to start a html page and then closed at the very end:
 ```html
 <!DOCTYPE html>
 <html>
@@ -42,17 +40,36 @@ For Example:
 ```
 
 ## The `<head>` Element
-The `<head>` element contains metadata about the document, such as character encoding, title, and linked resources. For Example:
+The `<head>` element contains metadata about the document, such as character encoding, title, and linked resources:
 ```html
 <!DOCTYPE html>
 <html>
-  <head>
+  <head> 
      <meta charset="UTF-8">
      <title>My Web Page</title>
      <link rel="stylesheet" href="styles.css">
   </head>
 </html>
 ```
+
+## The `<meta>` Element
+The `<meta>` element provides metadata about the document, including character encoding and authorship information: 
+```html
+<!DOCTYPE html>
+<html>
+  <head> 
+     <meta charset="UTF-8">
+  </head>
+</html>
+```
+
+## The `<title>` Element
+The `<title>` element sets the title of the web page, displayed in the browser's title bar or tab:
+
+
+
+
+
 
 
 
