@@ -24,19 +24,19 @@ HTML document structure forms the foundation of web pages. Understanding its com
 ### The `<!DOCTYPE>` Declaration
 The `<!DOCTYPE>` declaration specifies the document type and version of HTML being used in your web page:
 ```html
-<!DOCTYPE html>
+<!DOCTYPE html> // declaring the document type
 ```
 
 ## The `<html>` Element
 The `<html>` element is the root element of an HTML document, enclosing all other elements. Meaning a html will be declared to start a html page and then closed at the very end:
 ```html
 <!DOCTYPE html>
-<html>
+<html> //housing all the elements of a HTML
    <head>
       <body>
       </body>
    </head>
-</html>
+</html> //ending the whole document
 ```
 
 ## The `<head>` Element
@@ -44,11 +44,11 @@ The `<head>` element contains metadata about the document, such as character enc
 ```html
 <!DOCTYPE html>
 <html>
-  <head> 
+  <head> // housing all of the metadata about the document 
      <meta charset="UTF-8">
      <title>My Web Page</title>
      <link rel="stylesheet" href="styles.css">
-  </head>
+  </head> // ending the metadata housing 
 </html>
 ```
 
@@ -58,13 +58,89 @@ The `<meta>` element provides metadata about the document, including character e
 <!DOCTYPE html>
 <html>
   <head> 
-     <meta charset="UTF-8">
+     <meta charset="UTF-8"> //providing metadata about the document 
   </head>
 </html>
 ```
 
 ## The `<title>` Element
 The `<title>` element sets the title of the web page, displayed in the browser's title bar or tab:
+```html
+<!DOCTYPE html>
+<html>
+  <head> 
+     <title>My Web Page</title> //making the browsers title
+  </head>
+</html>
+```
+
+## The `<link>` Element
+The `<link>` element links external resources like stylesheets or icon files to the document:
+```html
+<!DOCTYPE html>
+<html>
+  <head> 
+     <link rel="stylesheet" href="styles.css"> //linking resources
+  </head>
+</html>
+```
+
+## The `<script>` Element
+The <script> element embeds or references JavaScript code for interactivity. It can be placed within the `<head>` section or at the end of the `<body>` section for performance optimization. 
+The first example is placed in the `<head>` section. Placing JavaScript in the `<head>` section is suitable for scripts that need to be loaded before the page content is rendered. This is often used for scripts that affect the page's appearance or behavior:
+```html
+<!DOCTYPE html>
+<html>
+<head>
+   <meta charset="UTF-8">
+   <title>My Web Page</title>
+   
+   <script>
+      // JavaScript code placed in the head section
+   </script>
+
+</head>
+</html>
+```
+
+The second example show script being called at the end of the `<body>` element. Placing JavaScript at the end of the `<body>` section is recommended for scripts that can run after the page content is loaded. This can improve page loading performance as scripts won't block content rendering:
+```html
+<!DOCTYPE html>
+<html>
+<head>
+   <meta charset="UTF-8">
+</head>
+  <body>
+      //content
+
+   <script>
+      // JavaScript code placed at the end of the body section
+   </script>
+  </body>
+</html>
+```
+
+## The `<body>` Element
+The `<body>` element contains the visible content of the web page. It defines the main content area that users interact with. All visible elements, such as headings, paragraphs, images, and links, are placed within the `<body>` element:
+```html
+<!DOCTYPE html>
+<html>
+<head>
+   <meta charset="UTF-8">
+</head>
+  <body> //start of the content 
+      //content
+  </body> // end of the content
+</html>
+```
+
+
+
+
+
+
+
+
 
 
 
