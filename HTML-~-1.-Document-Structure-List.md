@@ -140,15 +140,15 @@ The `<style>` element contains inline CSS rules for styling the document. CSS (C
 <html>
 <head>
    <meta charset="UTF-8">
-   <style>
-      <!--Define CSS rules for styling the document-->
-      body {
+   <style> 
+       /* Define CSS rules for styling the document */
+            body {
          font-family: Arial, sans-serif;
          background-color: #f0f0f0;
          margin: 0;
          padding: 0;
       }
-      <!--Add more CSS rules as needed-->
+      /* Add more CSS rules as needed */
    </style>
 </head>
 </html>
