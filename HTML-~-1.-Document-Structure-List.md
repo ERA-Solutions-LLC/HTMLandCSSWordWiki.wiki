@@ -29,12 +29,12 @@ The `<!DOCTYPE>` declaration specifies the document type and version of HTML bei
 The `<html>` element is the root element of an HTML document, enclosing all other elements. Meaning a html will be declared to start a html page and then closed at the very end:
 ```html
 <!DOCTYPE html>
-<html> <!--housing all the elements of a HTML-->
+**<html>** <!--housing all the elements of a HTML-->
    <head>
       <body>
       </body>
    </head>
-</html> <!--ending the whole document-->
+**</html>** <!--ending the whole document-->
 ```
 
 ## The `<head>` Element
