@@ -19,6 +19,17 @@ The `<form>` element is used to define a container for form elements and user in
 </form>
 ```
 
+## `<label>`
+The `<label>` element is used to create a label for form elements such as input fields, radio buttons, checkboxes, and more. Labels provide a clear and accessible description of what the associated input element represents, making forms more user-friendly and accessible.
+```html
+<form> 
+  <label for="username">Username:</label> <!-- Creating a title/label for the input. Allowing to see what the input type wants --> 
+  <input type="text" id="username" name="username" required>
+
+  <input type="submit" value="Submit">
+</form>
+```
+
 ## `<input>` 
 The `<input>` element is the most versatile form element, used for various input types, including text, password, checkbox, radio buttons, and more.
 ```html
