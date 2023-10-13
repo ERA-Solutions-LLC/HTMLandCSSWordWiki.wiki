@@ -1,11 +1,11 @@
 # Table of Contents
 1. [Introduction](#introduction)
 2. [Forms and Input](#Forms-and-Input) 
-   - [`<form>`] 
-   - [`<input>`]
-   - [`<textarea>`]
-   - [`<select>`]
-   - [`<button>`]
+   - [`<form>`](#form)
+   - [`<input>`](#input)
+   - [`<textarea>`](#textarea)
+   - [`<select>`](#select)
+   - [`<button>`](#button)
 
 ---
 ## `<form>` >
