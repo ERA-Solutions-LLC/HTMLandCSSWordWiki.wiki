@@ -27,9 +27,7 @@
 In this section, you will find explanations and examples for each of the following HTML elements. Each element is presented along with its usage within an HTML document, so you can see how it fits into the overall structure of a webpage. Whether you're a beginner learning HTML or an experienced developer looking for quick reference, this section will help you understand and use these document content elements effectively.
 
 ## Document Content
-
 Document content elements are used to create and structure the visible content of a web page.
----
 
 ## `<body>`
 
