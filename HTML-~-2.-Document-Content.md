@@ -2,6 +2,8 @@
 1. [Introduction](#introduction)
 2. [Document Content](#document-content)
    - [`<body>`](#body)
+   - [`<div>`](#div)
+   - [`<span>`](#span)
    - [Headings](#headings)
    - [`<p>`](#p)
    - [`<br>`](#br)
