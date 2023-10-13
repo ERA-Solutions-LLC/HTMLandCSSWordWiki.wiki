@@ -10,6 +10,14 @@
 ---
 ## `<form>` >
 The `<form>` element is used to define a container for form elements and user input. It is a crucial element for creating interactive forms on web pages.
+```html
+<form action="submit.php" method="post">
+  <label for="username">Username:</label>
+  <input type="text" id="username" name="username" required>
+
+  <input type="submit" value="Submit">
+</form>
+```
 
 ## `<input>` 
 The `<input>` element is the most versatile form element, used for various input types, including text, password, checkbox, radio buttons, and more.
