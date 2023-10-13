@@ -2,6 +2,7 @@
 1. [Introduction](#introduction)
 2. [Forms and Input](#Forms-and-Input) 
    - [`<form>`](#form)
+   - [`<label>`](#label)
    - [`<input>`](#input)
    - [`<textarea>`](#textarea)
    - [`<select>`](#select)
