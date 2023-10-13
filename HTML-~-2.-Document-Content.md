@@ -11,6 +11,9 @@
    - [`<pre>`](#pre)
    - [`<blockquote>`](#blockquote)
    - [`<q>`](#q)
+   - [`<ul>`](#ul)
+   - [`<ol>`](#ol)
+   - [`<li>`](#li)
    - [`<cite>`](#cite)
    - [`<abbr>`](#abbr)
    - [`<address>`](#address)
@@ -188,6 +191,61 @@ The `<q>` element defines an inline quotation, typically used for short, inline 
    <body>
       <p>He said <q>Hello</q>.</p> <!--Will create a more subtle quote next to the normal paragraph text-->
    </body>
+</html>
+```
+
+## `<ul>`
+The `<ul>` element is used in HTML to create an unordered list. An unordered list typically consists of a list of items where the order of items is not important, and the items are usually represented with bullet points. Each list item is enclosed within an `<li>` (list item) element.
+Unordered lists are commonly used for menus, navigation, or any list of items where the sequence of items doesn't matter.
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My Web Page</title>
+  </head>
+   <body> 
+      <ul> <!-- This will create a bullet list since the order does not matter--> 
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+      </ul>  
+   </body> 
+</html>
+```
+
+## `<ol>`
+The `<ol>` element is used in HTML to create an ordered list. In an ordered list, the order of items is important, and items are typically numbered or labeled in a specific sequence. Ordered lists are commonly used for creating lists of steps, rankings, or any situation where item order is significant.
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My Web Page</title>
+  </head>
+   <body> 
+      <ol> <!-- This will create number list starting with '1.'--> 
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+      </ol>  
+   </body> 
+</html>
+```
+
+## `<li>`
+The `<li>` element is used to define individual items within both ordered and unordered lists. Each `<li>` element represents a single item in the list, whether it's part of an ordered list or an unordered list.
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My Web Page</title>
+  </head>
+   <body> 
+      <ol>  
+        <li>Item 1</li> <!-- Creating a item in the list and the stores the content for the item list--> 
+        <li>Item 2</li>
+        <li>Item 3</li>
+      </ol>  
+   </body> 
 </html>
 ```
  
