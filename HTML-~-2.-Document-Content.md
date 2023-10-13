@@ -41,6 +41,44 @@ The `<body>` element contains the visible content of the web page, including tex
    </body> <!--End of the body-->
 </html>
 ```
+
+## '<div>'
+The `<div>` element is a block-level container used to group and structure content within an HTML document. It is often employed for layout, styling, and organization of content into separate blocks or divisions.
+Unlike the `<span>` element, which is inline, the `<div>` element creates a block-level container that can contain other block-level or inline elements. It is frequently used in combination with CSS to create columns, sidebars, or other layout components.
+```html
+<!DOCTYPE html>
+<html>
+   <head>
+      <title>My Web Page</title>
+   </head>
+   <body> 
+      <div> <!-- Block level container to group anything inside of it-->
+         <p>This is a paragraph</p>
+      </div>
+
+      <div> <!-- Will be separated from the first container-->
+         <p>This is a second paragraph</p>
+      </div>
+   </body> 
+</html>
+```
+
+## `<span>`
+The `<span>` element is an inline container used to apply styles or scripting to specific portions of text or inline elements. It does not inherently affect the layout or appearance of the content but serves as a hook for CSS styling or JavaScript interactions.
+It's typically used to target and style a specific portion of text within a larger block of content. For example, you can change the color or font style of a specific word or phrase within a paragraph without affecting the surrounding text.
+```html
+<!DOCTYPE html>
+<html>
+   <head>
+      <title>My Web Page</title>
+   </head>
+   <body> 
+      <p>This is a <span style="color: blue;">blue</span> word.</p> 
+      <!-- This will specifically target this section of span -->  
+   </body> 
+</html>
+```
+
 ## Headings
 Headings define the structure and hierarchy of content, with `<h1>` being the highest (most important) and `<h6>` the lowest.
 ```html
