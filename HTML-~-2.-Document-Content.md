@@ -29,8 +29,10 @@ In this section, you will find explanations and examples for each of the followi
 ## Document Content
 
 Document content elements are used to create and structure the visible content of a web page.
+---
 
 ## `<body>`
+
 The `<body>` element contains the visible content of the web page, including text, images, links, and other elements. It encompasses all the content that users see in their web browsers. There can be multiple bodies to a web page for multiple bodies of content. 
 ```html
 <!DOCTYPE html>
@@ -44,7 +46,7 @@ The `<body>` element contains the visible content of the web page, including tex
 </html>
 ```
 
-## '<div>'
+## `<div>`
 The `<div>` element is a block-level container used to group and structure content within an HTML document. It is often employed for layout, styling, and organization of content into separate blocks or divisions.
 Unlike the `<span>` element, which is inline, the `<div>` element creates a block-level container that can contain other block-level or inline elements. It is frequently used in combination with CSS to create columns, sidebars, or other layout components.
 ```html
