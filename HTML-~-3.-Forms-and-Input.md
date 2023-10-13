@@ -10,7 +10,7 @@
    - [`<button>`](#button)
 
 ---
-## `<form>` >
+## `<form>` 
 The `<form>` element is used to define a container for form elements and user input. It is a crucial element for creating interactive forms on web pages.
 ```html
 <form> <!-- Creates a container for form elements and user inputs allowing them to be used-->
