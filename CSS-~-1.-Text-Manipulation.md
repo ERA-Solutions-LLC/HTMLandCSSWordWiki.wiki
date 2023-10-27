@@ -21,9 +21,13 @@
 ---
 
 ## Color
+The color property is used to specify the color of text. You can set the text color using color names, hexadecimal color codes, RGB values, or other color notations.
+```CSS
+p {
+  color: #FF5733;
+}
 
-Description of the `color` property.
-
+```
 ## Font Family
 
 Description of the `font-family` property.
