@@ -2,16 +2,16 @@
 
 1. [Introduction](#introduction)
 2. [Background Manipulation](#background-manipulation)
-   - [Background Color](#background-color)
-   - [Background Image](#background-image)
-   - [Background Repeat](#background-repeat)
-   - [Background Position](#background-position)
-   - [Background Size](#background-size)
-   - [Background Attachment](#background-attachment)
-   - [Background Origin](#background-origin)
-   - [Background Clip](#background-clip)
-   - [Background Blur](#background-blur)
-   - [Background Filter](#background-filter)
+   - [background-color](#background-color)
+   - [background-image](#background-image)
+   - [background-repeat](#background-repeat)
+   - [background-position](#background-position)
+   - [background-size](#background-size)
+   - [background-attachment](#background-attachment)
+   - [background-origin](#background-origin)
+   - [background-clip](#background-clip)
+   - [background-blur](#background-blur)
+   - [background-filter](#background-filter)
 
 ---
 
