@@ -20,7 +20,7 @@
 
 ---
 
-## Color
+## color
 The color property is used to specify the color of text. You can set the text color using color names, hexadecimal color codes, RGB values, or other color notations.
 ```CSS
 p {
@@ -28,7 +28,7 @@ p {
 }
 ```
 
-## Font Family
+## font-family
 The font-family property allows you to define the font family used for text within an element. You can specify multiple fonts in a comma-separated list, providing fallback options in case the preferred font is not available. 
 ```CSS
 p {
@@ -36,7 +36,7 @@ p {
 }
 ```
 
-## Font Size
+## font-size
 The font-size property determines the size of text. You can set the size in various units, such as pixels (px), ems (em), percentages (%), and more.
 ```CSS
 p {
@@ -44,7 +44,7 @@ p {
 }
 ```
 
-## Font Weight
+## font-weight
 The font-weight property controls the thickness or boldness of the text. It can take values like "normal," "bold," or numeric values (e.g., 400 for normal, 700 for bold).
 ```CSS
 p {
@@ -52,7 +52,7 @@ p {
 }
 ```
 
-## Font Style
+## font-style
 The font-style property defines the style of the font, such as italic or oblique. 
 ```CSS
 p {
@@ -60,7 +60,7 @@ p {
 }
 ```
  
-## Text Align
+## text-align
 The text-align property is used to specify the horizontal alignment of text within its container. It can be set to values like "left," "center," "right," or "justify." 
 ```CSS
 p {
@@ -68,7 +68,7 @@ p {
 }
 ```
  
-## Text Decoration
+## text-decoration
 The text-decoration property controls text decoration, which includes options like underline, overline, and line-through.
 ```CSS
 p {
@@ -76,7 +76,7 @@ p {
 }
 ```
  
-## Text transform
+## text-transform
 The text-transform property is used to alter the capitalization of text. It can be set to values like "uppercase," "lowercase," or "capitalize." 
 ```CSS
 p {
@@ -84,7 +84,7 @@ p {
 }
 ```
  
-## Line Height
+## line-height
 The line-height property sets the height of a line of text, affecting the spacing between lines. It can be set in various units.
 ```CSS
 p {
@@ -92,7 +92,7 @@ p {
 }
 ```
  
-## Letter Spacing
+## letter-spacing
 The letter-spacing property adjusts the spacing between characters, allowing you to increase or decrease the space between letters.
 ```CSS
 p {
@@ -100,7 +100,7 @@ p {
 }
 ```
  
-## Word Spacing
+## word-spacing
 The word-spacing property controls the spacing between words in a line of text.
 ```CSS
 p {
@@ -108,7 +108,7 @@ p {
 }
 ```
  
-## Text Indent
+## text-indent
 The text-indent property sets the indentation of the first line in a block of text.
 ```CSS
 p {
@@ -116,7 +116,7 @@ p {
 }
 ```
  
-## White Space
+## white-space
 The white-space property determines how white space is handled within an element. It can be set to values like "normal," "nowrap," and "pre," affecting the handling of spaces, line breaks, and tabs.
 ```CSS
 p {
@@ -124,7 +124,7 @@ p {
 }
 ```
  
-## Text Direction
+## text-direction
 The direction property defines the text direction, allowing you to specify whether text is displayed from left to right (ltr) or right to left (rtl).
 ```CSS
 p {
@@ -132,7 +132,7 @@ p {
 }
 ```
  
-## Text Shadow
+## text-shadow
 The text-shadow property adds a shadow to text, providing emphasis and style. It takes values for horizontal and vertical shadow offsets, blur radius, and shadow color.
 ```CSS
 p {
