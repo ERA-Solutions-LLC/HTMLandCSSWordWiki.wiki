@@ -1,22 +1,22 @@
 ## Table of Contents
 
 1. [Introduction](#introduction)
-2. [CSS Text Manipulation] 
-   - [Color](#color)
-   - [Font Family](#font-family)
-   - [Font Size](#font-size)
-   - [Font Weight](#font-weight)
-   - [Font Style](#font-style)
-   - [Text Align](#text-align)
-   - [Text Decoration](#text-decoration)
-   - [Text Transform](#text-transform)
-   - [Line Height](#line-height)
-   - [Letter Spacing](#letter-spacing)
-   - [Word Spacing](#word-spacing)
-   - [Text Indent](#text-indent)
-   - [White Space](#white-space)
-   - [Text Direction](#direction)
-   - [Text Shadow](#text-shadow)
+2. [CSS Text Manipulation](#css-text-manipulation) 
+   - [color](#color)
+   - [font-family](#font-family)
+   - [font-size](#font-size)
+   - [font-weight](#font-weight)
+   - [font-style](#font-style)
+   - [text-align](#text-align)
+   - [text-decoration](#text-decoration)
+   - [text-transform](#text-transform)
+   - [line-height](#line-height)
+   - [letter-spacing](#letter-spacing)
+   - [word-spacing](#word-spacing)
+   - [text-indent](#text-indent)
+   - [white-space](#white-space)
+   - [text-direction](#direction)
+   - [text-shadow](#text-shadow)
 
 ---
 
