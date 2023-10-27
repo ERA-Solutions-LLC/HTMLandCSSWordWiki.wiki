@@ -1,21 +1,22 @@
 ## Table of Contents
 
-
-- [Color](#color)
-- [Font Family](#font-family)
-- [Font Size](#font-size)
-- [Font Weight](#font-weight)
-- [Font Style](#font-style)
-- [Text Align](#text-align)
-- [Text Decoration](#text-decoration)
-- [Text Transform](#text-transform)
-- [Line Height](#line-height)
-- [Letter Spacing](#letter-spacing)
-- [Word Spacing](#word-spacing)
-- [Text Indent](#text-indent)
-- [White Space](#white-space)
-- [Text Direction](#direction)
-- [Text Shadow](#text-shadow)
+1. [Introduction](#introduction)
+2. [CSS Text Manipulation] 
+   - [Color](#color)
+   - [Font Family](#font-family)
+   - [Font Size](#font-size)
+   - [Font Weight](#font-weight)
+   - [Font Style](#font-style)
+   - [Text Align](#text-align)
+   - [Text Decoration](#text-decoration)
+   - [Text Transform](#text-transform)
+   - [Line Height](#line-height)
+   - [Letter Spacing](#letter-spacing)
+   - [Word Spacing](#word-spacing)
+   - [Text Indent](#text-indent)
+   - [White Space](#white-space)
+   - [Text Direction](#direction)
+   - [Text Shadow](#text-shadow)
 
 ---
 
