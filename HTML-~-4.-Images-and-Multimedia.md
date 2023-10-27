@@ -16,12 +16,16 @@
 ## `<a>` 
 The `<a>` element, also known as an anchor element, is used to create hyperlinks, allowing users to navigate between web pages or different sections within the same page.
 ```html
+<!-- Anchor element (link) with text -->
+<a href="https://www.example.com">Visit Example.com</a>
 
 ```
  
 ## `<img>` 
 The `<img>` element is used to embed images in web pages, enhancing visual content and improving user engagement.
 ```html
+<!-- Image element with source and alt text -->
+<img src="https://www.example.com/image.jpg" alt="An example image">
 
 ```
  
