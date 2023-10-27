@@ -138,7 +138,7 @@ The text-shadow property adds a shadow to text, providing emphasis and style. It
 p {
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
 }
-<!-- has a shadow that is 2 pixels to the right, 2 pixels down, with a blur radius of 4 pixels, and a shadow color with a 50% opacity -->
+/*  has a shadow that is 2 pixels to the right, 2 pixels down, with a blur radius of 4 pixels, and a shadow color with a 50% opacity */
 ```
  
 
